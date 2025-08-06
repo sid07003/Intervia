@@ -1,0 +1,51 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle (if using)
+.gradle
+build/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Database files
+*.h2.db
+*.mv.db
+
+# Docker (optional)
+*.pid
+
+# VS Code (if you ever open it there)
+.vscode/
+
+# Ignore test reports
+/test-output/
+
+# Kafka local data (optional if running Kafka locally)
+kafka-logs/
+zookeeper-logs/
